@@ -1,6 +1,6 @@
 # Github Instructions 
 ### Download/Clone repository
-```
+```bash
 git clone https://github.com/path/to/repo.git
 cd {Repository}
 git status
@@ -10,7 +10,7 @@ git status
 
 ### Create your own Branch
 **NEVER make changes directly to the master br!!!**
-```
+```bash
 git checkout -b {Branch Name}
 ```
 ##### Branch naming convention goes as First Initial, Last Initial, Changes you will make to the Branch 
@@ -22,7 +22,7 @@ Verify you are on your branch. From here on, any changes you make will affect on
 
 
 ### Saving changes to your branch
-```
+```bash
 git add . # If files deleted a -A may be necessary
 git commit -m "Breif description of changes made"
 git push origin {Branch Name}
@@ -31,20 +31,24 @@ git push origin {Branch Name}
 
 
 ### Pulling changes from github repository
-```git pull```
+```bash
+git pull
+```
 *or*
-```git pull origin {Branch Name}```
+```bash
+git pull origin {Branch Name}
+```
 
 
 ### Merging Your branch with master
 ##### Update master branch with information on the git
-```
+```bash
 git checkout master
 git pull origin master
 ```
 
 ##### Merge in master with the branch
-```
+```bash
 git checkout {Branch Name}
 git merge master
 # Fix merge conflicts
