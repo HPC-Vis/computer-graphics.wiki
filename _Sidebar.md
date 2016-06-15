@@ -1,4 +1,4 @@
-[**Home**](http://github.com/HPC-Vis/computer-graphics/wiki/home)  
+[**Home**](https://github.com/HPC-Vis/computer-graphics/wiki/)  
 [**Home**](github.com/HPC-Vis/computer-graphics/wiki/home)  
 [**Home**](github.com/HPC-Vis/computer-graphics/wiki/home)  
 [**Home**](github.com/HPC-Vis/computer-graphics/wiki/home)  
