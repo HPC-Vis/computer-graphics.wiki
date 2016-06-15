@@ -1,5 +1,10 @@
 [**Home**](https://github.com/HPC-Vis/computer-graphics/wiki/)  
 [**Simple Usage of GitHub**](https://github.com/HPC-Vis/computer-graphics/wiki/Simple-Usage-of-GitHub)  
-[**Home**](https://github.com/HPC-Vis/computer-graphics/wiki/)  
-[**Home**](https://github.com/HPC-Vis/computer-graphics/wiki/)  
-[**Home**](https://github.com/HPC-Vis/computer-graphics/wiki/)  
+[**Classes**](https://github.com/HPC-Vis/computer-graphics/wiki/Classes)
+
+1.  [**Camera Class**](https://github.com/HPC-Vis/computer-graphics/wiki/Camera-Class)
+2.  [**Window Class**](https://github.com/HPC-Vis/computer-graphics/wiki/Window-Class)
+2.  [**Window Class**](https://github.com/HPC-Vis/computer-graphics/wiki/Window-Class)
+2.  [**Window Class**](https://github.com/HPC-Vis/computer-graphics/wiki/Window-Class)
+2.  [**Window Class**](https://github.com/HPC-Vis/computer-graphics/wiki/Window-Class)
+2.  [**Window Class**](https://github.com/HPC-Vis/computer-graphics/wiki/Window-Class)
