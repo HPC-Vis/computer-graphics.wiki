@@ -1,4 +1,7 @@
 # Functions
+#### Engine(string name)
+Stores the passed in values for use later when initializing the window. The height and width are set with the window and will make a full screen window.
+
 #### Engine(string name, int width, int height)
 Stores the passed in values for use later when initializing the window.
 
