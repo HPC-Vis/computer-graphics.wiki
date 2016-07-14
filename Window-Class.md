@@ -5,7 +5,7 @@ Sets the window to 0.
 #### ~Window()
 Stops the SLD window and closes it.
 
-#### bool Initialize(const string &name, int* height, int* width)
+#### bool Initialize(const string &name, int* width, int* height)
 Sets up the SDL widow with the given name of the given height and width.
 
 #### void Swap()
