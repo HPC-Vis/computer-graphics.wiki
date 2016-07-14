@@ -1,4 +1,5 @@
 [**Home**](https://github.com/HPC-Vis/computer-graphics/wiki/)  
+[**Installation Instructions**](https://github.com/HPC-Vis/computer-graphics/wiki/Installation)  
 [**Simple Usage of GitHub**](https://github.com/HPC-Vis/computer-graphics/wiki/Simple-Usage-of-GitHub)  
 [**Classes**](https://github.com/HPC-Vis/computer-graphics/wiki/Classes)
 
