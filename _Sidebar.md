@@ -2,7 +2,7 @@
 [**Installation Instructions**](https://github.com/HPC-Vis/computer-graphics/wiki/Installation)  
 [**Github Setup**](https://github.com/HPC-Vis/computer-graphics/wiki/Github-Setup)    
 [**Simple Usage of GitHub**](https://github.com/HPC-Vis/computer-graphics/wiki/Simple-Usage-of-GitHub)  
-[**Classes**](https://github.com/HPC-Vis/computer-graphics/wiki/Classes)
+**Classes**
 
 1.  [**Camera Class**](https://github.com/HPC-Vis/computer-graphics/wiki/Camera-Class)
 2.  [**Window Class**](https://github.com/HPC-Vis/computer-graphics/wiki/Window-Class)
