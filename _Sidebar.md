@@ -2,6 +2,7 @@
 [**Dependencies, Building, and Running**](https://github.com/HPC-Vis/computer-graphics/wiki/Dependencies,-Building,-and-Running)  
 [**Github Setup**](https://github.com/HPC-Vis/computer-graphics/wiki/Github-Setup)    
 [**Simple Usage of GitHub**](https://github.com/HPC-Vis/computer-graphics/wiki/Simple-Usage-of-GitHub)  
+[**Using OpenGL 2.7**](https://github.com/HPC-Vis/computer-graphics/wiki/Using-OpenGL-2.7)  
 **Classes**
 
 1.  [**Camera Class**](https://github.com/HPC-Vis/computer-graphics/wiki/Camera-Class)
