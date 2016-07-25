@@ -1,5 +1,5 @@
 [**Home**](https://github.com/HPC-Vis/computer-graphics/wiki/)  
-[**Installation Instructions**](https://github.com/HPC-Vis/computer-graphics/wiki/Installation)  
+[**Dependencies, Building, and Running**](https://github.com/HPC-Vis/computer-graphics/wiki/Dependencies,-Building,-and-Running)  
 [**Github Setup**](https://github.com/HPC-Vis/computer-graphics/wiki/Github-Setup)    
 [**Simple Usage of GitHub**](https://github.com/HPC-Vis/computer-graphics/wiki/Simple-Usage-of-GitHub)  
 **Classes**
