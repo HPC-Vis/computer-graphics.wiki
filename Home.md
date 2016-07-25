@@ -2,6 +2,6 @@
 
 Use this Wiki to navigate the project classes, how to use Github, and how to get this project running on your home machine.
 
-OpenGL 3.3 is used for this project, but there are options to use OpenGL 2.7 since not all virtual machines will support the 3.3 version. Read the Dependency Instructions to get this working.
+OpenGL 3.3 is used for this project, but there are options to use OpenGL 2.7 since not all virtual machines will support the 3.3 version. Read this section in order to fix this issue [Using OpenGL 2.7](https://github.com/HPC-Vis/computer-graphics/wiki/Using-OpenGL-2.7).
 
 This was built for use at the University of Nevada, Reno Computer Graphics class.
