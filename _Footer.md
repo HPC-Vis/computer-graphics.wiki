@@ -1,1 +1,1 @@
-![Image of UNR](https://www.unr.edu/Images/president/im/basic-logos/stacked-logo-thumb.png) !
+![Image of UNR](http://www.unr.edu/Images/unr/sandbox/CSE-B2(0).png) !
