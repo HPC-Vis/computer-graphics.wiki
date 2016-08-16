@@ -10,7 +10,7 @@ In this step use the terminal and change to a directory where you would like the
 
 ```bash
 git clone https://github.com/HPC-Vis/computer-graphics.git
-rm -rf .git
+rm -rf .git/
 git init
 git add .
 git commit -m "First Commit"
