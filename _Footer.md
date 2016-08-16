@@ -1,1 +1,1 @@
-![Image of UNR](https://www.unr.edu/Images/unr/sandbox/CSE-B2(0).png)
+![Image of UNR](https://www.unr.edu/shc/images/index/UNR-logo.png)![Image of UNR](https://www.unr.edu/Images/unr/sandbox/CSE-B2(0).png)
