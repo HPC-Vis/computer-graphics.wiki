@@ -8,8 +8,11 @@ git status
 **git status: This will show the branch you are on plus changes made.**
 ****
 
+## Read Before Continuing 
+The following instructions are written with group collaboration in mind. When working on a group project the usage of a git repository will help with code changes and merge conflicts. The following will go over standard git convention for this purpose. When working on individual projects it is not necessary to create a new branch and push to that branch; all changes may be made to master directly. When reading the rest of this Wiki just replace the places of {Branch Name} with master. Of course master already exists so do not create it, and there is no need to merge to master when work is done on master.
+
 ### Create your own Branch
-**NEVER make changes directly to the master br!!!**
+**NEVER make changes directly to the master branch**
 ```bash
 git checkout -b {Branch Name}
 ```
